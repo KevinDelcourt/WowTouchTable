@@ -1,0 +1,19 @@
+# Per-table settings and local diagnostics
+/calibration.json
+/calibration.tmp
+/touch-trace.png
+*.log
+/dist/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
